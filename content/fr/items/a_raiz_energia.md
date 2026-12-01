@@ -61,5 +61,4 @@ Pendant 6 secondes, vous êtes invulnérable, plus rapide et blessez tout ce que
 - Il ne fonctionne pas dans l'arène finale d'un [Combat de Dresseurs](../mechanics/batalla.html).
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : rien de plus : le minuteur repart simplement à 6 secondes.

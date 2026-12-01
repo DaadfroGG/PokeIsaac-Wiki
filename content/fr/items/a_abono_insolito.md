@@ -62,5 +62,4 @@ Vous repoussez au loin les ennemis et les tirs proches, et étourdissez les enne
 - Il se déclenche toujours quand vous l'utilisez, même dans une salle vide, et consomme la charge.
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : la vague part deux fois de suite (2 dégâts, nouvelle poussée).

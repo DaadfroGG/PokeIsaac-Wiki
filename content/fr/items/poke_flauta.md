@@ -62,5 +62,4 @@ Endort les ennemis 5 secondes ; le premier coup sur un ennemi endormi inflige l
 - Il est inutilisable quand il ne reste aucun ennemi non-boss dans la salle, et aucune charge n'est alors dépensée.
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec une [Pile Cellulaire](d_pila.html), l'objet peut stocker le double de charge.

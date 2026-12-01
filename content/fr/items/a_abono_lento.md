@@ -59,5 +59,4 @@ Les ennemis de la salle passent au ralenti pendant 6 secondes
 - S'il n'y a rien à affecter, rien ne se passe et vous gardez la charge.
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : le ralentissement dure les mêmes 6 secondes, mais les tirs déjà en vol sont ralentis deux fois (un quart de leur vitesse).

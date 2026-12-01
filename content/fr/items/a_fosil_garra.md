@@ -62,5 +62,4 @@ Vous perdez un demi-cœur et infligez 40 % de dégâts en plus dans cette salle 
 - C'est un multiplicateur de votre stat de Dégâts (affiché sur le HUD), donc il suit les [rendements décroissants](../mechanics/rendimientos.html) des multiplicateurs (plein jusqu'à ×2,3, total plafonné à ×3).
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : une utilisation paie deux fois et donne les deux bonus d'un coup (×1,96).

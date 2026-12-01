@@ -57,5 +57,4 @@ Double vos Pokédollars (jusqu'à +25)
 - Il ne fonctionne pas dans l'arène finale d'un [Combat de Dresseurs](../mechanics/batalla.html).
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : votre argent est doublé deux fois (+25 au plus à chaque fois).

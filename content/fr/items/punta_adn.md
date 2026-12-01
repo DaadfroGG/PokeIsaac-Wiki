@@ -61,5 +61,4 @@ Vous échangez votre place avec l'ennemi le plus éloigné et l'étourdissez
 - S'il n'y a aucun ennemi valide dans la salle, il ne fait rien et aucune charge n'est dépensée.
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec une [Pile Cellulaire](d_pila.html), l'objet peut stocker le double de charge.

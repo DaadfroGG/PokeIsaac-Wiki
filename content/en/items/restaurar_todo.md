@@ -58,5 +58,4 @@ Fully restores your health
 - It can't be used while your health is already full, and then no charge is spent. Soul hearts don't count as health for this.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With a [Cell Battery](d_pila.html) the item can store twice its charge.

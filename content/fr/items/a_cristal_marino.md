@@ -60,5 +60,4 @@ Vous tirez douze de vos tirs tout autour de vous, avec tous leurs effets
 - Il se déclenche toujours quand vous l'utilisez, même dans une salle vide, et consomme la charge.
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : vous lancez 24 tirs.

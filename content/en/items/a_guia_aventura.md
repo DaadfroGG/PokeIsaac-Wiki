@@ -59,5 +59,4 @@ All enemies in the room take a huge hit
 - If there is nothing to affect, nothing happens and you keep the charge.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): every enemy is hit twice.

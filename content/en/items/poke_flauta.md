@@ -62,5 +62,4 @@ Puts enemies to sleep for 5 seconds; the first hit on a sleeping one deals tripl
 - It can't be used when there is no non-boss enemy left in the room, and then no charge is spent.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With a [Cell Battery](d_pila.html) the item can store twice its charge.

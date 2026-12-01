@@ -55,5 +55,4 @@ Returns to the starting room
 - It doesn't work in the final arena of a [Trainer Battle](../mechanics/batalla.html).
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): nothing more: you only travel once.

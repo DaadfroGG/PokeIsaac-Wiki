@@ -59,5 +59,4 @@ A slash in front of you that deals ×10 damage and cuts enemy shots
 - It always goes off when you press it, even in an empty room, and uses the charge.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): you slash twice.

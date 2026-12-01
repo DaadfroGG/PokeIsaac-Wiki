@@ -62,5 +62,4 @@ Enemies in the room turn shiny and drop coins
 - Bosses are not affected. It can't be used when no non-boss enemy is left, and then no charge is spent.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With a [Cell Battery](d_pila.html) the item can store twice its charge.

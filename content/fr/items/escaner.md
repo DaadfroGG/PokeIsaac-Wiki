@@ -59,5 +59,4 @@ Analyse les ennemis de la salle : ils subissent 50 % de dégâts en plus
 - S'il n'y a rien à affecter, rien ne se passe et vous gardez la charge.
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : rien de plus : un ennemi ne peut être analysé qu'une fois.

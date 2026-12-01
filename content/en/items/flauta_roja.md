@@ -59,5 +59,4 @@ You recover half a heart for each enemy in the room (up to 3 hearts)
 - It doesn't work in the final arena of a [Trainer Battle](../mechanics/batalla.html).
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): you heal twice (up to 6 hearts).

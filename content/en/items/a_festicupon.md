@@ -70,5 +70,4 @@ Pocket slot machine: pay 1 PokéDollar and sometimes win a pickup (no charge)
 - It doesn't work in the final arena of a [Trainer Battle](../mechanics/batalla.html).
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): each use pulls twice, paying 1 PokéDollar for each pull.

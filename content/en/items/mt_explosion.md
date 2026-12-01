@@ -59,5 +59,4 @@ A big explosion around you that doesn't hurt you
 - It always goes off when you press it, even in an empty room, and uses the charge.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): two explosions go off.

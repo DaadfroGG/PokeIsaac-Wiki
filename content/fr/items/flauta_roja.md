@@ -59,5 +59,4 @@ Vous récupérez un demi-cœur par ennemi dans la salle (jusqu'à 3 cœurs)
 - Il ne fonctionne pas dans l'arène finale d'un [Combat de Dresseurs](../mechanics/batalla.html).
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : vous êtes soigné deux fois (jusqu'à 6 cœurs).

@@ -61,5 +61,4 @@ Captures a weak enemy: it will follow you
 - The companion deals the same damage as every other companion: 2, plus 0.4 for every floor already passed (2 on the first floor, 5.6 on floor 10). It keeps growing as you go down, whatever floor you caught it on (see [Companions](../mechanics/companeros.html)).
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With a [Cell Battery](d_pila.html) the item can store twice its charge.

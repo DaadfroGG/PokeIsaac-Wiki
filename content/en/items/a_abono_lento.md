@@ -59,5 +59,4 @@ The room's enemies move in slow motion for 6 seconds
 - If there is nothing to affect, nothing happens and you keep the charge.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): the slow lasts the same 6 seconds, but shots already in the air are slowed twice (a quarter of their speed).

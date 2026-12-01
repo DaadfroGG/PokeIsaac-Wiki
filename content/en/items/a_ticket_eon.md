@@ -63,5 +63,4 @@ Duplicates the items on the room's pedestals. Used up on use
 - It doesn't work in the final arena of a [Trainer Battle](../mechanics/batalla.html).
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): nothing more: the items are only copied once.

@@ -56,5 +56,4 @@ Vitesse très élevée pendant 6 secondes
 - Il se déclenche toujours quand vous l'utilisez, même dans une salle vide, et consomme la charge.
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec le [Plongeur Devon](d_bombona_devon.html) : rien de plus : le minuteur repart simplement à 6 secondes.

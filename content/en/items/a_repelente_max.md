@@ -57,5 +57,4 @@ A shield protects you from everything for 8 seconds
 - It doesn't work in the final arena of a [Trainer Battle](../mechanics/batalla.html).
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): nothing more: the timer just restarts at 8 seconds.

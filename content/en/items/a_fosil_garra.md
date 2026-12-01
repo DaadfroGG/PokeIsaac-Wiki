@@ -62,5 +62,4 @@ You lose half a heart and deal 40 % more damage in this room (up to twice; no ch
 - It is a multiplier on your Damage stat (shown on the HUD), so it follows the [diminishing returns](../mechanics/rendimientos.html) on multipliers (full up to ×2.3, total capped at ×3).
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): one press pays twice and gives both boosts at once (×1.96).

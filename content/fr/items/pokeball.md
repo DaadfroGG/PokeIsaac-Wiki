@@ -61,5 +61,4 @@ Capture un ennemi affaibli : il vous accompagnera
 - Le compagnon inflige les mêmes dégâts que tous les autres compagnons : 2, plus 0,4 par étage déjà passé (2 au premier étage, 5,6 à l'étage 10). Ils continuent de grandir quand vous descendez, quel que soit l'étage de la capture (voir [Compagnons](../mechanics/companeros.html)).
 
 ## Cumul
-- Les objets actifs ne se cumulent pas : vous n'en portez qu'un à la fois. En ramasser un autre les échange, et l'ancien reste sur le piédestal avec sa charge.
 - Avec une [Pile Cellulaire](d_pila.html), l'objet peut stocker le double de charge.

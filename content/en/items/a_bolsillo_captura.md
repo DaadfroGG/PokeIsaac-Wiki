@@ -60,7 +60,6 @@ Your companions are doubled in this room
 - It is still worth it on a build that already fills the 450 projectile limit. Measured with 6 [Repeat Ball](f_acopio_ball.html) Dittos on a 12 attacks/s multishot build: going to 12 Dittos multiplied damage on a boss by about 1.8 from a distance and 2.6 up close, even though many shots were then removed by the limit; with [Devon Scuba Gear](d_bombona_devon.html) (18 Dittos), about 2.5 and 3.
 
 ## Stacking
-- Active items don't stack: you hold one at a time. Picking up another active swaps them, and the old one stays on the pedestal with its charge.
 - With [Devon Scuba Gear](d_bombona_devon.html): each companion gets two copies.
 - With [Cell Battery](d_pila.html): once both charge bars are full (8 rooms), you can use it twice in the same room. The second use copies your permanent companions again (never the copies), so each one gets a second copy.
 - Copies keep the damage of the companion they copy. With 6 [Repeat Ball](f_acopio_ball.html) Dittos: 12 after one use, 18 with Devon Scuba Gear or with two uses through Cell Battery, 30 with both.
